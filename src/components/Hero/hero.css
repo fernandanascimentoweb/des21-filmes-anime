@@ -1,0 +1,116 @@
+.hero {
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    align-items: flex-start;
+}
+
+.hero-text h2 {
+    font-size: 34px;
+    font-family: var(--font-r);
+    font-weight: 400;
+    color: var(--color-white);
+}
+
+.hero-text h5 {
+    color: var(--color-gray);
+    font-family: var(--font-i);
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.hero-image {
+    margin-top: 50px;
+    width: 100%;
+    height: 700px;
+    position: relative;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../../assets/one-punch-man.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.hero-image::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../../assets/overlay.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+.text {
+    position: absolute;
+    bottom: 50px;
+    left: 40%;
+    transform: translateX(-50%);
+    z-index: 2;
+    max-width: 1000px;
+    padding: 20px;
+    text-align: left;
+    background: transparent ;
+}
+
+.text h3 {
+    font-size: 44px;
+    font-family: var(--font-r);
+    font-weight: 500;
+    color: var(--color-white);
+    width: 848px;
+    height: 36px;
+    background: transparent;
+}
+
+.text p {
+    color: var(--color-gray);
+    font-family: var(--font-i);
+    width: 848px;
+    height: 44px;
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 40px;
+    background: transparent;
+}
+
+
+@media (max-width: 1024px) {
+    .text {
+        left: 50%;
+    }
+    .hero-text {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-text h2 {
+        font-size: 20px;
+    }
+    .hero-text h5 {
+        font-size: 14px;
+    }
+    .hero-image {
+        width: 400px;
+        height: 280px;
+    }
+    .text {
+        left: 110%;
+    }
+    .text h3 {
+        font-size: 18px;
+    }
+    .text p {
+        margin-top: 10px;
+        font-size: 13px;
+        width: 298px;
+        
+    }
+}
+

@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--color-black);
+}
+
+:root {
+  --font-r: "Rubik", sans-serif;
+  --font-i: "Inter", sans-serif;
+  
+  --color-white: #FFFFFF;
+  --color-gray: #BFBFBF;
+  --color-blacklig: #151B26;
+  --color-black: #06090F;
+  --color-blue: #00A3FF;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 130px;
+}
